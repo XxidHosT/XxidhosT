@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://jualgame.id">
-    <img src="./assets/header.svg" width="100%" alt="JualGame — PT Central Asia Triputra" />
+    <img src="./assets/jg-header.svg" width="100%" alt="JualGame — PT Central Asia Triputra" />
   </a>
 </div>
 
@@ -17,7 +17,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/products.svg" width="100%" alt="JualGame Ecosystem — Digital Storefront, Creator SaaS Tools, Server Automation" />
+  <img src="./assets/jg-ecosystem.svg" width="100%" alt="JualGame Ecosystem — Digital Storefront, Creator SaaS Tools, Server Automation" />
 </div>
 
 <br/>
@@ -53,6 +53,6 @@
 
 <div align="center">
   <a href="https://jualgame.id">
-    <img src="./assets/footer.svg" width="100%" alt="JualGame — PT Central Asia Triputra" />
+    <img src="./assets/jg-footer.svg" width="100%" alt="JualGame — PT Central Asia Triputra" />
   </a>
 </div>

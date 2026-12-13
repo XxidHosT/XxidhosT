@@ -9,21 +9,10 @@
 
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
-    .line-draw {
-      stroke-dasharray: 1200;
-      stroke-dashoffset: 1200;
-      animation: draw 1.3s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards;
-    }
-    .dot-blink {
-      animation: pulse 2.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
-    }
-    @keyframes draw {
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 0.35; }
-      50%      { opacity: 1; }
-    }
+    .line-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: draw 1.3s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
+    .dot-blink { animation: pulse 2.6s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+    @keyframes draw  { to { stroke-dashoffset: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
   </style>
 
   <rect x="0.5" y="0.5" width="1199" height="87" rx="12" fill="#141416" stroke="#2a2b2f"/>
