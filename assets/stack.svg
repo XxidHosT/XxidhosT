@@ -1,0 +1,40 @@
+<svg width="1200" height="84" viewBox="0 0 1200 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Technology Stack">
+  <defs>
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#141416" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#141416" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="marqueeClip">
+      <rect x="0" y="0" width="1200" height="84" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; font-size: 13px; font-weight: 600; letter-spacing: 2.2px; }
+    .track {
+      animation: marquee 26s linear infinite;
+    }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-1180px); }
+    }
+  </style>
+
+  <g clip-path="url(#marqueeClip)">
+    <rect x="0.5" y="0.5" width="1199" height="83" rx="12" fill="#141416" stroke="#2a2b2f"/>
+
+    <!-- Seamless dual-track kinetic ticker -->
+    <g class="track">
+      <text class="mono" x="24" y="47" fill="#e8e4da">TYPESCRIPT <tspan fill="#ff5a00">·</tspan> NEXT.JS <tspan fill="#ff5a00">·</tspan> NODE.JS <tspan fill="#ff5a00">·</tspan> GO <tspan fill="#ff5a00">·</tspan> PYTHON <tspan fill="#ff5a00">·</tspan> LUAU <tspan fill="#ff5a00">·</tspan> PRISMA <tspan fill="#ff5a00">·</tspan> POSTGRESQL <tspan fill="#ff5a00">·</tspan> DOCKER <tspan fill="#ff5a00">·</tspan> CADDY <tspan fill="#ff5a00">·</tspan> LINUX <tspan fill="#ff5a00">·</tspan> CLOUDFLARE <tspan fill="#ff5a00">·</tspan></text>
+      <text class="mono" x="1204" y="47" fill="#e8e4da">TYPESCRIPT <tspan fill="#ff5a00">·</tspan> NEXT.JS <tspan fill="#ff5a00">·</tspan> NODE.JS <tspan fill="#ff5a00">·</tspan> GO <tspan fill="#ff5a00">·</tspan> PYTHON <tspan fill="#ff5a00">·</tspan> LUAU <tspan fill="#ff5a00">·</tspan> PRISMA <tspan fill="#ff5a00">·</tspan> POSTGRESQL <tspan fill="#ff5a00">·</tspan> DOCKER <tspan fill="#ff5a00">·</tspan> CADDY <tspan fill="#ff5a00">·</tspan> LINUX <tspan fill="#ff5a00">·</tspan> CLOUDFLARE <tspan fill="#ff5a00">·</tspan></text>
+    </g>
+
+    <!-- Soft obsidian edge fade masks -->
+    <rect x="1" y="1" width="96" height="82" fill="url(#fadeLeft)"/>
+    <rect x="1103" y="1" width="96" height="82" fill="url(#fadeRight)"/>
+  </g>
+</svg>
